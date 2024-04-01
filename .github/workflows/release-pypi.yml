@@ -10,9 +10,8 @@ on:  # Trigger the workflow on push or pull request, but only for the main branc
 # based on https://github.com/pypa/gh-action-pypi-publish
 
 jobs:
-  build:
+  releasing-pypi:
     runs-on: ubuntu-22.04
-
     steps:
     - uses: actions/checkout@v4
     - uses: actions/setup-python@v5
